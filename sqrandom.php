@@ -16,5 +16,6 @@ $result = $stmt->execute();
 
 // 4. 結果を連想配列などで取得
 while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
+    var_dump($row['id']);
     var_dump($row['body']);
 }
