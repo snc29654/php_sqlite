@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PHP ajax</title>
   <script src="http://code.jquery.com/jquery-1.6.2.min.js"></script>
   <script>
@@ -239,6 +240,10 @@
 
   });
   </script>
+
+
+
+
 </head>
 <body>
   <h1>AJAXからsqliteを実験する</h1>
