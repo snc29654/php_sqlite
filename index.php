@@ -247,8 +247,8 @@
     <p><input id="send" value="DB書き込み" type="submit" /></p>
     <p><input id="read" value="DB読み出し" type="submit" />
     <p><input id="scrape" value="スクレイピング" type="submit" />
-    <p><input id="html" value="html格納" type="submit" />
-    <input id="entry" value="エントリー読み出し" type="submit" /></p>
+    <p><input id="html" value="html格納" style="font:20pt MS ゴシック;width:200px; height:50px"type="submit" /></p>
+    <p><input id="entry" value="エントリー読み出し" type="submit" /></p>
 
     <p><input id="search" value="検索" type="submit" />
     <textarea name="srch" id="srch" cols="20" rows="1">検索文字</textarea></p>
@@ -259,9 +259,9 @@
     <p><textarea name="request1" id="request1" cols="80" rows="30">読み出し領域</textarea></p>
     <p><input id="select" value="選択" type="submit" /></p>
     <p><input id="last" value="最後" type="submit" /></p>
-    <p><input id="random" value="ランダム" type="submit" /></p>
     <p><input id="delete" value="削除" type="submit" /></p>
     <p><textarea name="delno" id="delno" cols="10" rows="1">id no</textarea></p>
+    <p><input id="random" value="ランダム"style="font:20pt MS ゴシック;width:200px; height:50px" type="submit" /></p>
      <p id="inbox"></p>
   </form>
 </body>
