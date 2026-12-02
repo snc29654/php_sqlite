@@ -255,7 +255,7 @@
 
 
     <p><input id="readhtml" value="DBhtml読み出し" type="submit" /></p>
-    <p><textarea name="request" id="request" cols="80" rows="10">記事かスクレイピングurlを記述</textarea></p>
+    <p><textarea name="request" id="request" cols="80" rows="10" placeholder="URLまたは記事を記述"></textarea></p>
     <p><textarea name="request1" id="request1" cols="80" rows="30">読み出し領域</textarea></p>
     <p><input id="select" value="選択" type="submit" /></p>
     <p><input id="last" value="最後" type="submit" /></p>
