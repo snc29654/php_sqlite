@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>簡易パスワード認証</title>
+<script>
+  function password(){
+    var PASS = prompt('パスワードを入力してください。');
+    location.href = PASS+'.php';
+  }
+</script>
+</head>
+<body>
+<form>
+  <input type="button" value="メンバーページへ" onClick="password()">
+</form>
+</body>
+</html>
